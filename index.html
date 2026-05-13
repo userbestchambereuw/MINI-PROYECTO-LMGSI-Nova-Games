@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <!--Diego González Basanta-->
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+    <!--Permite que la web sea RESPONSIVE-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova-Games</title>
+
+    <!--Vinculación a al archivo style.css-->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body> 
+    <!--Cabecera principal que contiene el logo y menú-->
+    <header class="cabecera">
+        <!--Logo de la tienda-->
+        <div class="logo">
+            <h2>🎮Nova-Games🎮</h2>
+        </div>
+
+        <!--Botón de menú para activar el desplegable mediante JavaScript-->
+        <div class="menu-btn">
+            <button id="btn-menu">≡ Menú</button>
+        </div>
+        <!--Lista de enlaces del menú desplegable-->
+        <nav id="menu-desplegable" class="enlaces">
+            <a href="#">Inicio</a>
+            <a href="#">Videojuegos</a>
+            <a href="#">Registro</a>
+        </nav>
+    </header>
+
+    <main>
+        <!--Es la sección que muestra las imagenes de los productos-->
+        <section class="seccion-galeria">
+            <h2>Nuestras novedades de videojuegos</h2>
+            <div class="galeria-principal">
+                <!--Imagen principal con mayor tamaño-->
+                <img src="src\league-of-legends-Logo.jpg" width="300" alt="Juego 1" class="img-principal">
+                <!--Contenedor con las imagenes secundarias con menor tamaño-->
+                <div class="galeria-secundaria">
+                    <img src="src\Valorant_Logo.png" width="80" alt="Juego 2">
+                    <img src="src\Arena_logo.jfif" width="80" alt="Juego 3">
+                    <img src="src\Rocket_League_Logo.jpg" width="80" alt="Juego 4">
+                </div>
+            </div>
+        </section>
+
+        <!--Es la sección de compra de videojuegos dónde se lleva a cabo la funcionalidad de la calculadora-->
+        <section class="seccion-compra">
+            <h2>Compra tu videojuego</h2>
+            <div class="contenedor-calculadora">
+                <form id="form-calculadora">
+                    <!--Cantidad:Input numérico con restricción de mínimo 1 para evitar errores lógicos-->
+                    <label for="cantidad">Cantidad:</label>
+                    <input type="number" id="cantidad" value="2" min="1">
+                    
+                    <!--El 'value' de cada opción representa el precio de cada unidad-->
+                    <label for="tipo">Elige el juego:</label>
+                    <select id="tipo">
+                        <option value="12">League of Legends (12€)</option>
+                        <option value="10">Valorant (10€)</option>
+                        <option value="20">Arena Breakout (20€)</option>
+                        <option value="30">Rocket League (30€)</option>
+                    </select>
+                    
+                    <button type="submit">Calcular Total</button>
+                </form>
+                
+                <!--Aquí se muestra el resultado final calculado gracias a JavaScript-->
+                <div id="resultado-texto"></div>
+            </div>
+        </section>
+
+        <!--Es la sección del formulario de registro-->
+        <section class="seccion-registro">
+            <h2>Registro</h2>
+            <form id="form-registro" class="form-registro">
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                <!--Tipo email para validar que el formato es el correcto-->
+                <input type="email" placeholder="Tu correo" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!--Vinculación a al archivo script.js-->
+    <script src="script.js"></script>
+  </body>
+</html>
+
